@@ -598,6 +598,20 @@ function seedReal(force){try{if(!Array.isArray(S.sessions))S.sessions=[];if(!Arr
  if(!S.upcoming.some(x=>x.id===U37.id)&&!S.sessions.some(x=>x.id===U37.id)&&!S.deletedSeeds.includes(U37.id))S.upcoming.push(U37);
  const U38={id:'seedup38',date:'2026-11-28',time:'07:00',mins:90,int:'Normal',club:'',notes:'',partner:'TBD',opps:['TBD','TBD'],sides:{me:'L',partner:'R',o1:'L',o2:'R'}};
  if(!S.upcoming.some(x=>x.id===U38.id)&&!S.sessions.some(x=>x.id===U38.id)&&!S.deletedSeeds.includes(U38.id))S.upcoming.push(U38);
+ const U39={id:'seedup39',date:'2026-11-30',time:'06:45',mins:90,int:'Normal',club:'',notes:'',partner:'Juan',opps:['Marcos','TBD'],sides:{me:'R',partner:'L',o1:'L',o2:'R'}};
+ if(!S.upcoming.some(x=>x.id===U39.id)&&!S.sessions.some(x=>x.id===U39.id)&&!S.deletedSeeds.includes(U39.id))S.upcoming.push(U39);
+ const U40={id:'seedup40',date:'2026-11-30',time:'13:30',mins:90,int:'Normal',club:'',notes:'',partner:'Griff',opps:['Steve','Jon B'],sides:{me:'L',partner:'R',o1:'L',o2:'R'}};
+ if(!S.upcoming.some(x=>x.id===U40.id)&&!S.sessions.some(x=>x.id===U40.id)&&!S.deletedSeeds.includes(U40.id))S.upcoming.push(U40);
+ const U41={id:'seedup41',date:'2026-12-01',time:'13:00',mins:90,int:'Normal',club:'',notes:'',kind:'T'};
+ if(!S.upcoming.some(x=>x.id===U41.id)&&!S.sessions.some(x=>x.id===U41.id)&&!S.deletedSeeds.includes(U41.id))S.upcoming.push(U41);
+ const U42={id:'seedup42',date:'2026-12-01',time:'18:30',mins:90,int:'Normal',club:'',notes:'',partner:'Juan',opps:['TBD','TBD'],sides:{me:'R',partner:'L',o1:'L',o2:'R'}};
+ if(!S.upcoming.some(x=>x.id===U42.id)&&!S.sessions.some(x=>x.id===U42.id)&&!S.deletedSeeds.includes(U42.id))S.upcoming.push(U42);
+ const U43={id:'seedup43',date:'2026-12-02',time:'06:45',mins:90,int:'Normal',club:'',notes:'',partner:'Griff',opps:['Stephen','Russ'],sides:{me:'L',partner:'R',o1:'R',o2:'L'}};
+ if(!S.upcoming.some(x=>x.id===U43.id)&&!S.sessions.some(x=>x.id===U43.id)&&!S.deletedSeeds.includes(U43.id))S.upcoming.push(U43);
+ const U44={id:'seedup44',date:'2026-12-04',time:'14:30',mins:90,int:'Normal',club:'',notes:'',partner:'Juan',opps:['Dave H','Ettore'],sides:{me:'R',partner:'L',o1:'L',o2:'R'}};
+ if(!S.upcoming.some(x=>x.id===U44.id)&&!S.sessions.some(x=>x.id===U44.id)&&!S.deletedSeeds.includes(U44.id))S.upcoming.push(U44);
+ const U45={id:'seedup45',date:'2026-12-05',time:'07:00',mins:90,int:'Normal',club:'',notes:'',partner:'TBD',opps:['TBD','TBD'],sides:{me:'L',partner:'R',o1:'L',o2:'R'}};
+ if(!S.upcoming.some(x=>x.id===U45.id)&&!S.sessions.some(x=>x.id===U45.id)&&!S.deletedSeeds.includes(U45.id))S.upcoming.push(U45);
  if(!S.mig.wk44){S.upcoming.forEach(u=>{if(!u.gtype)u.gtype=suggestGT(u.partner,u.opps||[])});S.mig.wk44=1}
  if(!S.mig.profile1){S.profile=Object.assign({bf:13.5,age:42,heightIn:68,sex:'M',rhr:44},S.profile||{});S.weight=145;S.unit='lb';S.mig.profile1=1}
  if(!S.mig.gt1){const pre=ratings().pre;const sg=(m)=>{const p=pre[m.id];const ks=[key(m.partner),...(m.opps||[]).map(key)].filter(Boolean);if(!ks.length)return'I';const a=ks.reduce((x,k)=>x+(p&&p[k]!=null?p[k]:rt(k)),0)/ks.length;return a>=4.5?'A':'I'};S.sessions.forEach(m=>{if(m.type==='match'&&!m.gtype)m.gtype=sg(m)});S.upcoming.forEach(u=>{if(!u.gtype)u.gtype=suggestGT(u.partner,u.opps)});S.mig.gt1=1}
